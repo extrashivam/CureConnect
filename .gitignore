@@ -1,0 +1,26 @@
+# Maven build outputs
+target/
+*.war
+*.ear
+*.jar
+
+# IDE specific files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Local Database Files
+mysql-data/
+

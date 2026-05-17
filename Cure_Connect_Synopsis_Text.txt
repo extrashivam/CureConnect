@@ -1,0 +1,257 @@
+Cure Connect (Hospital Management System)
+Master of Computer Application
+Submitted to: LOVELY PROFESSIONAL UNIVERSITY, PHAGWARA, PUNJAB
+From 01/19/26 to 04/30/26
+
+SUBMITTED BY:
+Name of student: Shivansh Mishra
+Registration Number: 12515934
+
+Name of student: Shreedhar Pandey
+Registration Number: 12514760
+
+Submitted to:
+Mr. Naveen Bansal
+Assistant Professor
+
+---
+
+To whom so ever it may concern
+I, Shivansh Mishra, 12515934, Shreedhar Pandey, 12514760, hereby declare that the work done by me on "Cure Connect (Hospital Management System)" from Jan, 2026 to April, 2026, Lovely Professional University, Phagwara, Punjab, is a record of original work for the partial fulfillment of the requirements for the award of the degree, Master of Computer Application with Spec. (AI & ML).
+
+Shivansh Mishra (12515934)
+Shreedhar Pandey (12514760)
+Signature of the student
+Dated:
+
+---
+
+ACKNOWLEDGEMENT
+I would like to express my sincere gratitude to my project supervisor for their invaluable guidance and constant support throughout the development of the "Cure Connect (Hospital Management System)". Their profound insights into Java application development and relational database management were crucial in shaping the technical architecture of this project.
+
+I am also deeply thankful to the faculty members of the Computer Application department for providing the necessary resources, laboratories, and an encouraging environment for this work. Furthermore, I appreciate the authors of the various research papers and technical documents referenced in this report, whose methodologies and frameworks served as a vital foundation for this system's design and implementation. Finally, I thank my family and friends for their continuous motivation and belief in my abilities.
+
+Shivansh Mishra [12515934]
+Shreedhar Pandey [12514760]
+[15 March, 2026]
+
+---
+
+Table of Contents
+1. Acknowledgement by student - Page 2
+2. Profile of the Problem - Page 4
+3. Existing System (If any) - Page 5
+4. Introduction to existing system - Page 5
+5. Scope of existing system - Page 6
+6. DFD for present system - Page 7
+7. Future scope of the existing system - Page 8
+8. Problem analysis - Page 9
+9. Product definition of new system - Page 10
+10. Feasibility study for new system - Page 11
+11. Project planning for new system - Page 12
+12. Software Requirement Analysis - Page 13
+13. Introduction - Page 13
+14. General Description - Page 14
+15. Specific Requirements - Page 15
+16. Design (of new system) - Page 16
+17. System Design for new system - Page 16
+18. Design Notations for new system - Page 17
+19. Detailed Design of new system - Page 18
+20. Flow Charts for new system - Page 19
+21. DFD for new system - Page 20
+22. ER Diagram of new system (Database) - Page 21
+23. User Interfaces used in system (GUI) - Page 22
+24. Bibliography/References - Page 23-24
+
+---
+
+Profile of the Problem
+Healthcare facilities, particularly those in developing regions, often face significant challenges in managing large volumes of patient data, medical records, and administrative tasks using traditional methods [1].
+
+Common problems identified in manual hospital environments include:
+- Inefficient Data Management: Manual entry of patient information in paper registers leads to frequent clerical errors, illegible handwriting, and data fragmentation [3].
+- Time-Consuming Processes: Patients often experience long queues for registration, appointment booking, and billing, which significantly reduces overall patient satisfaction and operational throughput [2][14][7].
+- Difficulty in Record Retrieval: Searching for physical medical records in large archives is slow and labor-intensive, often leading to delays in treatment or loss of vital patient history [7][14].
+- Lack of Coordination: Communication between different departments, such as the pharmacy, laboratory, and central administration, is often delayed or disconnected, resulting in inefficient resource allocation [1][9].
+- Security and Integrity Risks: Physical records are susceptible to environmental damage (fire, water), physical loss, and unauthorized access, compromising patient confidentiality and institutional data integrity [14].
+
+---
+
+Introduction to Existing System
+The existing system in many small to medium-sized hospitals relies heavily on manual, paper-based documentation and verbal communication. Patient details are recorded in physical registers, appointments are booked through telephone logs or in-person ledgers, and billing is calculated manually based on handwritten service notes [1][3].
+
+This approach often leads to illegible handwriting, resulting in misinterpretations of critical information such as medication dosages or treatment instructions, which can increase the risk of medical errors. Retrieving patient records is time-consuming, as staff must manually search through stacks of files, leading to delays in care delivery and disrupted clinical workflows, especially during peak hours. Paper records are highly vulnerable to loss, damage, misplacement, or theft, compromising patient confidentiality and continuity of care when files go missing or become inaccessible. Storage becomes a significant issue, with limited physical space quickly overwhelmed by growing volumes of documents, forcing hospitals to dedicate rooms or off-site areas for archiving. Manual processes contribute to inefficiencies and higher staff workload, reducing time available for direct patient interaction and increasing administrative burden on nurses, doctors, and support staff. Overall, these limitations hinder quick information sharing across departments, slow down decision-making, and elevate the potential for fragmented care in resource-constrained settings.
+
+---
+
+Scope of Existing System
+The scope of the manual system is extremely limited and localized within individual departments. It lacks a centralized database, making it nearly impossible to track a patient's comprehensive medical history across different visits or departments [1][2]. The system is primarily reactive rather than proactive, focusing only on immediate record-keeping without any capability for data analysis, trend tracking, or long-term operational planning.
+
+These departmental silos prevent effective coordination of care, such as when a patient is referred from outpatient to inpatient or specialist services, often resulting in duplicated tests, redundant history-taking, and fragmented treatment plans. Without centralized access, critical details like allergies, past surgeries, or chronic conditions may be overlooked, heightening the risk of adverse events or suboptimal clinical decisions. The absence of any analytical tools means hospital administrators cannot monitor key performance indicators, such as average length of stay, readmission rates, or resource utilization patterns, limiting their ability to identify bottlenecks or implement improvements. Inventory management for medications and supplies remains guesswork-based, leading to frequent stockouts or overstocking due to the lack of usage trend visibility. Compliance with regulatory reporting requirements becomes burdensome and error-prone, as compiling aggregate data from scattered paper records demands extensive manual effort and is prone to inaccuracies. Ultimately, these constraints perpetuate inefficiencies, elevate operational costs, and restrict the hospital's capacity to deliver higher-quality, evidence-based, and patient-centered care in an increasingly complex healthcare environment.
+
+---
+
+DFD for Present System
+In the manual system, the data flow is characterized by physical movement of documents:
+1. Patient Input: The patient provides demographic and medical details verbally at the reception desk.
+2. Reception Process: Staff manually writes details in a physical registration ledger and issues a paper slip or identity card to the patient.
+3. Doctor Process: The doctor records diagnosis, vital signs, and prescriptions on a physical patient file or prescription pad.
+4. Laboratory/Pharmacy Process: If required, the patient carries physical paper prescriptions to the lab or pharmacy, where additional notes are added.
+5. Billing Process: A receptionist manually calculates fees by tallying the services noted in the patient file and issues a handwritten receipt.
+6. Storage: All paper files are archived in physical filing cabinets, often organized by date or serial number.
+
+---
+
+Future Scope of the Existing System
+The future scope of a manual system is severely constrained. As healthcare requirements move toward digital health records (EHR), regulatory compliance for data protection, and automated insurance processing, manual systems are becoming obsolete. Failure to transition to an automated system will inevitably lead to increased operational costs, decreased competitiveness, and a higher risk of medical errors [5][7][8].
+
+Moreover, manual record-keeping leads to persistent issues like illegible handwriting, incomplete documentation, and data silos, which hinder quick access to patient information and contribute to diagnostic delays or redundant testing. In an era of rising patient volumes and complex care coordination, these limitations exacerbate clinician burnout through excessive administrative burdens and reduce overall care efficiency. Without digital integration, facilities struggle with real-time data sharing across providers, limiting the adoption of advanced tools such as telemedicine, predictive analytics, or AI-driven decision support. This not only compromises patient safety and outcomes but also exposes organizations to greater legal and compliance risks, including potential malpractice claims from documentation gaps. Ultimately, clinging to manual processes in a rapidly digitizing healthcare landscape will result in unsustainable inefficiencies, eroded trust from patients and regulators, and exclusion from value-based care models that reward data-driven performance. Transitioning to EHR and automated systems is no longer optional but essential for long-term viability and quality improvement.
+
+---
+
+Problem Analysis
+The primary goal of problem analysis is to identify and quantify the gaps in the manual system. In the current setup, the "human factor" is the most significant bottleneck; clerical errors in manual recording led to inaccurate billing and medical histories [8]. The lack of a structured relational database (like MySQL) means there is no mechanism for data integrity, validation, or referential consistency [3]. Furthermore, the absence of a centralized scheduling engine leads to appointment overbooking and unpredictable wait times for patients, which can be mitigated by an automated system [2][10]. Analysis shows that a digital transition can reduce record retrieval time from several minutes to under five seconds [14].
+
+---
+
+Product Definition of New System
+Cure Connect is a robust Java-based desktop application (developed using NetBeans or IntelliJ) with a high-performance MySQL backend designed to centralize and streamline hospital operations.
+
+Core Modules and Functionalities:
+- Admin Module: Manages secure user accounts, hospital staff profiles, department classification, and global system settings [1][17].
+- Patient Management: Handles digital registration, demographic profile updates, and long-term history tracking [3][7][14]. It includes features for inpatient and outpatient classification [4].
+- Doctor Management: Manages physician profiles, specializations, practice schedules, and assigned patient lists [4][16].
+- Appointment Scheduling: An intelligent engine for booking, rescheduling, and cancellation of appointments, with real-time availability checks [2][10][16].
+- Billing and Financials: Automates fee calculation based on services, tracks payment status (paid/pending), and generates professional electronic invoices [7][12][17].
+- Electronic Medical Records (EMR): Stores detailed clinical data including vital signs, diagnoses, prescriptions, and historical treatment plans [3][13][15].
+- Pharmacy & Laboratory Interfaces: Allows for the digital transmission of prescriptions and lab orders, reducing paper transit and errors [7][18].
+
+---
+
+Feasibility Study for New System
+- Technical Feasibility: The system is built on the Java platform (JDK 17+), which offers platform independence, multi-threading capabilities, and robust security through JSSE [5][9][16]. MySQL provides a scalable, relational data store that can handle thousands of concurrent records. The required hardware is standard office equipment, making the technical barrier to entry very low [12][14].
+- Economic Feasibility: By utilizing open-source technologies such as the Java Community Edition and MySQL, the project minimizes software licensing costs [4][13]. The return on investment (ROI) is achieved through significant reductions in paper costs, administrative labor hours, and the prevention of billing errors [7][8].
+- Operational Feasibility: The system features an intuitive Graphical User Interface (GUI) designed for users with basic computer literacy. Workflow alignment with standard hospital practices ensures high user acceptance and minimal training requirements.
+
+---
+
+Project Planning for New System
+The development of Cure Connect follows the Waterfall Model, ensuring a disciplined approach to software engineering:
+1. Requirement Gathering (Phase 1): Extensive consultation with hospital staff to define functional modules and user roles.
+2. System Analysis & Design (Phase 2): Designing the logical and physical architecture, including DFDs, ERDs, and UI wireframes.
+3. Implementation/Coding (Phase 3): Developing the Java backend logic, GUI components, and database schema.
+4. Testing (Phase 4): Unit testing individual modules, integration testing for data flow, and user acceptance testing (UAT).
+5. Deployment & Training (Phase 5): Live installation on hospital servers and hands-on training for staff members.
+6. Maintenance (Ongoing): Regular updates and technical support for system performance.
+
+---
+
+Software Requirement Analysis (Introduction)
+The Software Requirement Specification (SRS) serves as the primary document detailing the functional and non-functional requirements of the Cure Connect system, ensuring alignment between developers and stakeholders. It provides a clear, unambiguous foundation for the entire development process by defining the system's purpose, scope, assumptions, dependencies, and constraints upfront.
+
+In healthcare applications like Cure Connect, the SRS is indispensable for incorporating rigorous regulatory compliance requirements, such as data privacy under laws like India's DPDP Act, HIPAA principles, or other relevant standards, through explicit specifications for encryption, access controls, audit trails, and consent management. The document systematically captures functional requirements, including core modules like patient onboarding, electronic health record (EHR) handling, real-time appointment booking, telemedicine integration, prescription management, laboratory and pharmacy workflows, and secure billing with insurance claim processing. Non-functional requirements are equally emphasized, covering aspects such as high system availability (e.g., 99.9% uptime), rapid response times for critical operations, scalability to support multiple healthcare facilities or growing patient loads, interoperability with external systems via standards like HL7 or FHIR, and robust security measures to protect sensitive health data. By establishing traceability between requirements, design, implementation, and testing, the SRS enables effective verification, validation, risk mitigation, and change control throughout the project lifecycle. Ultimately, a comprehensive SRS minimizes development ambiguities, reduces costly rework, supports accurate cost and timeline estimation, and serves as vital documentation for regulatory audits, certifications, and future system upgrades or integrations in the dynamic healthcare ecosystem.
+
+---
+
+General Description
+Cure Connect is a standalone desktop application following a client-server architecture. It provides a centralized interface for hospital management, supporting multiple user roles including System Admin, Medical Doctor, Receptionist, and Pharmacist [4][15][17].
+
+The system is designed to streamline core hospital operations by integrating essential modules such as patient registration and management, appointment scheduling, electronic medical records (EMR), outpatient (OPD) and inpatient (IPD) workflows, pharmacy inventory and dispensing, laboratory test ordering and result tracking, and billing with insurance processing. Role-based access control ensures that each user—such as the System Admin for overall configuration and user management, doctors for clinical documentation and prescriptions, receptionists for front-desk operations and scheduling, and pharmacists for medication handling—interacts only with relevant features, enhancing security and operational efficiency. Built as a desktop application, Cure Connect emphasizes reliable performance in environments with limited or unstable internet connectivity, making it suitable for small to medium-sized hospitals, clinics, or multi-specialty facilities in regions with variable network infrastructure. It supports data synchronization between client workstations and a central server for consistent information access across departments while maintaining compliance with healthcare data protection standards through features like encrypted storage, audit logs, and user authentication. Additional capabilities include reporting and analytics for administrative insights, prescription generation with drug interaction checks, and basic patient history tracking to support better clinical decision-making. Overall, Cure Connect aims to reduce manual paperwork, minimize errors, improve patient flow, and boost productivity in daily hospital activities through an intuitive, secure, and integrated desktop platform.
+
+---
+
+Specific Requirements
+Hardware Requirements (Client/Server):
+- Processor: Quad-core 2.5 GHz or higher.
+- RAM: 8 GB recommended for the server, 4 GB for clients.
+- Storage: 1 GB initial space for the application and database, with expandable storage for records.
+- Network: Local Area Network (LAN) for multi-user access.
+
+Software Requirements:
+- Operating System: Windows 10/11, Ubuntu Linux, or macOS.
+- Development Language: Java Development Kit (JDK 17 or higher) [5][12].
+- IDE: Eclipse, NetBeans 12.0+ or IntelliJ IDEA [3][12][14].
+- Database Management System: MySQL Server 8.0 [3][6][13][18].
+- GUI Framework: Java Swing or JavaFX for rich, responsive interfaces [12][14].
+- Security: Java Secure Socket Extension (JSSE) for encrypted data transmission.
+
+---
+
+Design (of New System) - System Design
+Cure Connect utilizes a 3-Tier Model-View-Controller (MVC) Architecture [13][16]:
+- View Tier: The user interface layer developed with Swing/JavaFX, allowing users to interact with the system via forms and dashboards.
+- Business Logic Tier (Controller): The core Java processing layer that handles business rules, data validation, and manages the flow between the UI and database.
+- Data Tier (Model): The MySQL database layer that ensures persistent storage and high availability of medical and administrative data.
+
+---
+
+Design Notations for New System
+The system design is documented using standard industry notations:
+- Unified Modeling Language (UML): Used for Use Case diagrams (identifying actor interactions), Class diagrams (defining object relationships), and Sequence diagrams (modeling logic flow) [4][16][17].
+- Data Flow Diagrams (DFD): Used to visualize how data enters, moves through, and is stored in the system [3][5].
+- Entity Relationship Diagrams (ERD): Used to define the logical structure of the database tables and their constraints [3][16][19].
+
+---
+
+Detailed Design of New System
+The detailed design involves the definition of specific Java classes such as 'Patient Record', 'Doctor Schedule', 'Appointment Manager', and 'Invoice Generator'. It includes detailed algorithms for appointment conflict resolution and automated bill generation based on standardized medical service codes. Data integrity is maintained through primary keys, foreign keys, and database triggers in MySQL.
+
+The system employs an object-oriented design pattern with clear separation of concerns: entity classes (e.g., Patient, Doctor, Appointment, Prescription, Billing Item) encapsulate core business data, while service classes (e.g., Appointment Service, Billing Service, Pharmacy Service) handle business logic and transaction coordination. The 'Appointment Manager' class implements a conflict detection algorithm that checks overlapping time slots by querying existing appointments for the same doctor and room/resource within a ±15-minute buffer, using efficient indexed queries on datetime fields. For billing, the 'Invoice Generator' applies rule-based logic to map consultation types, diagnostic tests, procedures, medications, and ward charges to predefined service codes (aligned with standard tariff lists such as CGHS or hospital-specific rate cards), automatically calculating subtotals, applicable discounts, taxes, and final payable amounts. Database design follows a normalized relational schema (primarily 3NF) with tables such as patients, doctors, appointments, prescriptions, lab_tests, pharmacy_inventory, invoices, and invoice_items, linked through appropriate foreign key constraints to prevent orphaned records. MySQL triggers are utilized for automatic updates, such as decrementing stock levels on prescription dispensing, logging audit entries for critical modifications, and enforcing business rules like preventing appointment creation for inactive doctors or patients. Additional design considerations include exception handling for concurrency conflicts (using optimistic locking via version columns), input validation at the service layer, and modular interfaces to support future extensibility, such as adding new modules for telemedicine or lab integration without major refactoring. This structured approach ensures robustness, maintainability, and traceability from requirements to implementation while adhering to healthcare-specific needs for accuracy, security, and auditability.
+
+---
+
+Flow Charts for New System
+Flow charts illustrate the logic of key system operations:
+- Appointment Booking: Start -> Select Patient -> Select Doctor -> Query Availability -> If Available: Confirm & Notify -> Else: Suggest Alternatives -> End.
+- Patient Discharge & Billing: Start -> Fetch Medical Services -> Calculate Subtotal -> Apply Discounts/Insurance -> Generate Invoice -> Confirm Payment -> Update Patient Status -> End.
+
+---
+
+DFD for New System
+- Level 0 (Context Diagram): Shows the "Cure Connect" system as a single process interacting with external entities like patients (providing data), Doctors (viewing/adding records), and Administrators (managing the system).
+- Level 1 DFD: Breaks down the system into sub-processes: 1.1 Registration, 1.2 Appointment Management, 1.3 Medical Record Update, 1.4 Billing, and 1.5 Pharmacy Management [3][5].
+
+---
+
+ER Diagram of New System (Database Schema Mapping)
+The database schema consists of several interconnected tables:
+- Patients: patient_id (PK), first_name, last_name, dob, gender, contact_no, address, age, phone.
+- Doctors: doctor_id (PK), name, specialization, qualification, shift_time.
+- Appointments: appt_id (PK), patient_id (FK), doctor_id (FK), appt_date, date, status (booked/completed/cancelled).
+- Medical_Records: record_id (PK), patient_id (FK), doctor_id (FK), diagnosis, prescription, visit_date.
+- Bills: bill_id (PK), patient_id (FK), amount, total_amount, tax, net_amount, status / payment_status.
+- Admin: admin_id (PK), name, email.
+
+---
+
+User Interfaces Used in System (GUI)
+The system's GUI is designed for efficiency and clarity:
+- Login Dashboard: Secure, role-based login screen for staff.
+- Central Dashboard: A summary view showing today's appointments, available doctors, and critical patient alerts.
+- Registration Form: A multi-tab form for entering extensive patient details, including medical history and insurance info.
+- Scheduling Screen: A calendar-based interface for easy appointment drag-and-drop.
+- EMR View: A tabbed interface for doctors to view historical visits, lab results, and current prescriptions in a single window.
+- Billing Portal: An automated screen that pulls all billable items for a patient and generates a PDF invoice.
+
+---
+
+Bibliography / References
+[1] https://www.researchgate.net/publication/392186183 Perancangan dan Implementasi Sistem Informasi Manajemen Kesehatan untuk Layanan Klinik
+[2] Pullaiah et al., "CareConnect: Streamlined Hospital Appointment System," Journal of Engineering and Applied Sciences, 2025. DOI:10.33425/3066-1226.1082
+[3] Haitami et al., "Sistem Informasi Pengelolaan Rekam Medis Rumah Sakit Menggunakan Java," STRING (Satuan Tulisan Riset dan Inovasi Teknologi), vol. 5, no. 1, 2020. DOI:10.30998/STRING.V5/1.4785
+[4] Fidelia et al., "Sistem Manajemen Rumah Sakit SUB-Sistem Penanganan Medis Pasien Rawat Jalan Menggunakan Aplikasi Java Server dan SMS Based Client," Transmisi, vol. 13, no. 2, pp. 64-70, 2011. DOI: 10.12777/TRANSMISI.13.2.64-70
+[5] Kathiravan et al., "Java-Powered Digital Healthcare Management: Innovating Medical Administration Systems," in Proc. IC2PCT, 2024. DOI: 10.1109/ic2pct60090.2024.10486813
+[6] Zhao, "Design and implementation of patient monitoring system based on Java," Proc. SPIE, 2023. DOI: 10.1117/12.2671314
+[7] Bittu et al., "Development of an automated hospital management system for enhanced patient care and operational efficiency," International Journal of Research Granthaalayah, vol. 12, no. 7, 2024. DOI:10.29121/granthaalayah.v12.i7.2024.6098
+[8] Gyu, "A medical information system and its driving method for WEB environment using Java technology," 2003.
+[9] He et al., "Design and Implementation of Information System Based on Java Technology Platform," Journal of Physics: Conference Series, vol. 2033, 2021. DOI:10.1088/1742-6596/2033/1/012123
+[10] Kumar et al., "DoConnect: Patients Health Care Application," in Proc. INOCON, 2024. DOI: 10.1109/inocon60754.2024.10511771
+[11] Chen et al., "Towards Designing Personal Health Information Management System Based on Java," Mobile Information Systems, 2021. DOI: 10.1155/2021/6269031
+[12] Oswal et al., "Developing an Efficient Desktop Application of Hospital Care Management System using Java and Database Management," International Journal of Bio-Science and Bio-Technology, vol. 7, no. 4, 2015. DOI: 10.14257/JBSBT.2015.7.4.07
+[13] Pérez et al., "Tracking and Minimization of Adverse Events in the Patient Care Process while In a Hospital Emergency Service Area," Proceedings, 2019. DOI: 10.3390/PROCEEDINGS2019031048
+[14] Otuagoma et al., "Design and development of a hospital biometric data management system," International Journal of Engineering Science and Technology, vol. 7, no. 1, 2023. DOI:10.29121/ijoest.v7.i1.2023.464
+[15] Petrovski et al., "Web-enabling an integrated Health Informatics System," 2001. DOI: 10.1007/978-1-4471-0719-4_49
+[16] Mocanu et al., "A Distributed Database System for Glaucoma Monitoring," European Journal for Biomedical Informatics, vol. 1, no. 1, 2005. DOI: 10.24105/EJBI.2005.01.1.5
+[17] Luo et al., "Design of Hospital Operation Management System Based on Business-Finance Integration," Computational Intelligence and Neuroscience, 2022. DOI: 10.1155/2022/8426044
+[18] Martínez et al., "Integración de un programa informático de prescripción de nutrición artificial hospitalaria con la historia clínica electrónica," Nutricion Hospitalaria, vol. 28, no. 5, 2013. DOI: 10.3305/NH.2013.28.5.6669
+[19] Dionisio et al., "Teleradiology as a Foundation for an Enterprise-wide Health Care Delivery System," Radiographics, vol. 20, no. 4, 2000. DOI:10.1148/RADIOGRAPHICS.20.4.G00JL321137

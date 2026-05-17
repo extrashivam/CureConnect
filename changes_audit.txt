@@ -1,0 +1,70 @@
+CureConnect Changes Audit Log
+
+1. Database Schema Evolution
+- Updated `schema.sql` to include support for new modules: Billing, Pharmacy, and Lab Tests.
+- Enhanced `users` table to support `PHARMACIST` and `LAB_TECHNICIAN` roles and `patient_type` (IPD/OPD).
+- Enhanced `medical_reports` table to capture Vital Signs (Blood Pressure, Temperature, Weight).
+- Added `bills`, `pharmacy_orders`, and `lab_tests` tables.
+
+2. Model Implementations
+- Updated `User.java` to include `patientType`.
+- Updated `MedicalReport.java` to include `bloodPressure`, `temperature`, and `weight`.
+- Created new model classes: `Bill.java`, `PharmacyOrder.java`, and `LabTest.java`.
+
+3. DAO (Data Access Object) Updates
+- Updated `UserDAO.java` to handle new fields (`patient_type`) during registration and profile updates.
+- Updated `MedicalReportDAO.java` to handle vital signs.
+- Updated `AppointmentDAO.java` to add an `updateAppointmentTime` method for rescheduling.
+- Created `BillDAO.java`, `PharmacyOrderDAO.java`, and `LabTestDAO.java` to handle database operations for new entities.
+
+4. Controller (Servlet) Enhancements
+- Updated `AuthServlet.java` to handle routing for new roles (PHARMACIST, LAB_TECHNICIAN) and capture `patientType` during registration.
+- Updated `DoctorServlet.java` to process vital signs, create pharmacy orders, and create lab test orders when a medical report is submitted.
+- Updated `AdminServlet.java` to handle billing endpoints (`/admin/billing`, `/admin/generate-bill`, `/admin/mark-paid`).
+- Updated `PatientServlet.java` to handle appointment rescheduling (`/patient/reschedule`).
+- Created `PharmacyServlet.java` and `LabServlet.java` to manage routing for their respective dashboards.
+
+5. View (JSP) Additions and Updates
+- Updated `register.jsp` to include a dropdown for Patient Type (OPD/IPD).
+- Updated `sidebar.jsp` to include navigation links for PHARMACIST, LAB_TECHNICIAN, and Billing (Admin).
+- Created `pharmacist/dashboard.jsp` to view prescriptions and mark them as dispensed.
+- Created `lab/dashboard.jsp` to view test orders and upload results.
+- Updated `doctor/add-report.jsp` to include input fields for Vital Signs and Lab Tests.
+- Updated `admin/patients.jsp` to display the Patient Type.
+- Created `admin/billing.jsp` to generate new bills and list recent invoices.
+- Updated `patient/appointments.jsp` to add a "Reschedule" button and modal.
+
+6. Login / Authentication Fix
+- Fixed invalid BCrypt password hashes in the seed data that prevented all logins.
+- Generated fresh valid BCrypt hashes for all user passwords.
+- Updated all user passwords directly in the running MySQL database.
+- Added Pharmacist and Lab Technician seed users to the database.
+- Updated `login.jsp` to show correct credentials per role.
+
+7. Working Login Credentials
+- Admin:       admin@cureconnect.com / admin123
+- Doctor:      arjun.sharma@cureconnect.com / doctor123
+- Patient:     raj.kumar@gmail.com / patient123
+- Pharmacist:  pharmacist@cureconnect.com / admin123
+- Lab Tech:    lab@cureconnect.com / admin123
+
+8. Book Appointment Fix
+- Fixed JSP compilation error in `book-appointment.jsp` caused by ES6 template literal `${}` syntax inside Javascript block which Tomcat/Jasper incorrectly parsed as JSP Expression Language (EL).
+- Replaced the template literals with standard, clean Javascript string concatenation.
+- Fixed cosmetic issue where "Dr. " prefix was duplicated in UI (e.g. "Dr. Dr. Arjun Sharma") by modifying `getFullName()` and `getDoctorName()` getters in `Doctor`, `Appointment`, `MedicalReport`, and `LabTest` models to automatically strip any existing duplicate "Dr. " prefix.
+
+9. Appointment Cancellation Enhancements
+- Modified `PatientServlet.java` to catch general `Exception` instead of just `SQLException` in `doPost` to ensure that any potential runtime exceptions (such as `NullPointerException` or `NumberFormatException` during parsing) are caught and gracefully displayed on `/jsp/error.jsp` rather than causing silent/unlogged Tomcat page crashes.
+- Added explicit, detailed console/stdout logs to `PatientServlet.java#handleCancel` to log both the parsed `appointmentId` and logged-in patient `userId`, as well as the exact database update execution status returned by the DAO, ensuring absolute visibility and easy troubleshooting.
+
+10. Automated Launcher Utility
+- Created a `run.bat` batch script in the root directory `D:\CureConnect`. This script automatically configures the local Java 11 and Maven environment variables (`JAVA_HOME` and `PATH`), clears the port 8080 if it is occupied by an orphaned process, and triggers `mvn clean tomcat7:run` so that the project can be run with a single click.
+
+11. Billing Badge CSS Bugfix
+- Replaced the complex inline JSTL style attribute on the Admin Billing portal (`billing.jsp`) with clean, standard CSS class mappings (`badge-confirmed` and `badge-pending`) from the central `style.css` stylesheet, completely eliminating strict CSS IDE syntax errors and warnings.
+
+12. Production Cloud Readiness & Render Deployment Support
+- Updated `DBConnection.java` to support connection string configuration via environment variables (`JDBC_DATABASE_URL`, `JDBC_DATABASE_USERNAME`, `JDBC_DATABASE_PASSWORD`) while safely falling back to local credentials, enabling zero-code-change cloud database integrations.
+- Created a production-ready multi-stage `Dockerfile` in the root workspace to compile the Java war package via Maven and host it automatically on Tomcat 9.
+- Generated a comprehensive step-by-step deployment guide `deployment_guide.md` covering cloud MySQL setup and Render service configurations.
+
